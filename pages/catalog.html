@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог | Мій сайт</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/catalog.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">MySite</a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Перемкнути тему">🌙 Тема</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">☰ Меню</button>
+      </div>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list" id="site-menu">
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="about.html">Про мене</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-title">
+      <div class="container">
+        <p class="eyebrow">Практична робота №9–10</p>
+        <h1>Каталог даних через JSON та fetch()</h1>
+        <p class="lead">Картки нижче не прописані вручну в HTML. Вони завантажуються з файлу data/items.json, фільтруються, сортуються й додаються в обране.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container catalog-panel">
+        <div class="catalog-controls">
+          <label class="search-field">
+            <span>Пошук</span>
+            <input type="search" data-search placeholder="Введіть назву або опис">
+          </label>
+
+          <label>
+            <span>Категорія</span>
+            <select data-category>
+              <option value="all">Усі категорії</option>
+              <option value="frontend">Frontend</option>
+              <option value="design">Design</option>
+              <option value="courses">Courses</option>
+              <option value="projects">Projects</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Сортування</span>
+            <select data-sort>
+              <option value="default">За замовчуванням</option>
+              <option value="title-asc">Назва А-Я</option>
+              <option value="rating-desc">Рейтинг ↓</option>
+              <option value="price-asc">Ціна ↑</option>
+              <option value="price-desc">Ціна ↓</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="catalog-info" data-result-count></p>
+        <div class="state-message" data-loading>Завантаження даних...</div>
+        <div class="state-message error-state" data-error hidden></div>
+        <div class="state-message" data-empty hidden>Нічого не знайдено. Спробуйте змінити пошук або фільтр.</div>
+
+        <div class="catalog-grid" data-catalog></div>
+        <button class="load-more" type="button" data-load-more hidden>Показати ще</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" data-details-modal hidden>
+    <div class="modal-overlay" data-close-details></div>
+    <article class="modal-content" role="dialog" aria-modal="true" aria-labelledby="details-title">
+      <button class="modal-close" type="button" data-close-details>×</button>
+      <div data-details-content></div>
+    </article>
+  </div>
+
+  <button class="back-to-top" type="button" aria-label="Повернутися вгору">↑</button>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span class="current-year"></span> MySite. JavaScript, fetch, JSON та localStorage.</p>
+    </div>
+  </footer>
+</body>
+</html>

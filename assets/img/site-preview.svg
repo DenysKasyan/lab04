@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="Web design illustration">
+  <rect width="900" height="600" rx="36" fill="#e9f2ff"/>
+  <rect x="90" y="90" width="720" height="420" rx="28" fill="#ffffff" stroke="#d9e2ec" stroke-width="4"/>
+  <rect x="130" y="130" width="640" height="60" rx="18" fill="#1d4e89"/>
+  <circle cx="160" cy="160" r="12" fill="#ffb703"/>
+  <circle cx="195" cy="160" r="12" fill="#ffffff" opacity="0.8"/>
+  <circle cx="230" cy="160" r="12" fill="#ffffff" opacity="0.8"/>
+  <rect x="130" y="230" width="280" height="190" rx="24" fill="#f7f9fc" stroke="#d9e2ec" stroke-width="3"/>
+  <rect x="450" y="230" width="320" height="32" rx="10" fill="#1d4e89" opacity="0.9"/>
+  <rect x="450" y="285" width="260" height="22" rx="8" fill="#5b6677" opacity="0.35"/>
+  <rect x="450" y="325" width="300" height="22" rx="8" fill="#5b6677" opacity="0.25"/>
+  <rect x="450" y="385" width="150" height="44" rx="16" fill="#ffb703"/>
+  <path d="M180 375 L245 300 L290 350 L325 315 L370 375 Z" fill="#1d4e89" opacity="0.85"/>
+  <circle cx="235" cy="275" r="28" fill="#ffb703"/>
+</svg>

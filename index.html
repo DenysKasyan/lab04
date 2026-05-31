@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головна | Мій сайт</title>
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="stylesheet" href="./styles/responsive.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">MySite</a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Перемкнути тему">🌙 Тема</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">☰ Меню</button>
+      </div>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list" id="site-menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="./pages/about.html">Про мене</a></li>
+          <li><a href="./pages/contact.html">Контакти</a></li>
+          <li><a href="./pages/catalog.html">Каталог</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">Практична робота CSS</p>
+          <h1>Оформлення багатосторінкового HTML-сайту</h1>
+          <p class="lead">Цей сайт демонструє підключення зовнішніх CSS-файлів, роботу з кольорами, відступами, таблицями, зображеннями, формами та адаптивністю.</p>
+          <a class="button" href="./pages/about.html">Дізнатися більше</a>
+        </div>
+        <figure class="image-card">
+          <img src="./assets/img/site-preview.svg" alt="Ілюстрація вебсайту">
+          <figcaption>Адаптивний мінісайт з єдиним дизайном.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Що було оформлено</h2>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Навігація</h3>
+            <p>Горизонтальне меню створене за допомогою Flexbox, має стани наведення та активної сторінки.</p>
+          </article>
+          <article class="card">
+            <h3>Контент</h3>
+            <p>Заголовки, абзаци, списки, картки та зображення мають спільний акуратний стиль.</p>
+          </article>
+          <article class="card">
+            <h3>Адаптивність</h3>
+            <p>На мобільних екранах меню й блоки перебудовуються для зручного перегляду.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container content-card">
+        <h2>Переваги використання CSS</h2>
+        <ul class="styled-list">
+          <li>Окреме зберігання оформлення у CSS-файлах.</li>
+          <li>Єдиний стиль для всіх сторінок сайту.</li>
+          <li>Зручне редагування кольорів через CSS-змінні.</li>
+          <li>Адаптація сторінки під різні розміри екрана.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container table-wrapper">
+        <h2>Таблиця елементів сайту</h2>
+        <table>
+          <caption>Основні елементи, які були стилізовані</caption>
+          <thead>
+            <tr>
+              <th>Елемент</th>
+              <th>Що зроблено</th>
+              <th>Сторінка</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Header</td>
+              <td>Фон, тінь, навігація Flexbox</td>
+              <td>Усі сторінки</td>
+            </tr>
+            <tr>
+              <td>Table</td>
+              <td>Рамки, відступи, контрастний заголовок</td>
+              <td>index.html</td>
+            </tr>
+            <tr>
+              <td>Media</td>
+              <td>Картки для аудіо та відео</td>
+              <td>about.html</td>
+            </tr>
+            <tr>
+              <td>Form</td>
+              <td>Поля, кнопка, focus та hover</td>
+              <td>contact.html</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+    <section class="section">
+      <div class="container content-card">
+        <h2>FAQ: інтерактивний акордеон</h2>
+        <div class="accordion">
+          <button class="accordion-button" type="button" aria-expanded="true">Що додає JavaScript?</button>
+          <div class="accordion-panel">
+            <p>JavaScript додає взаємодію з користувачем: меню, тему, фільтри, модальне вікно та перевірку форми.</p>
+          </div>
+          <button class="accordion-button" type="button" aria-expanded="false">Чи потрібно створювати новий сайт?</button>
+          <div class="accordion-panel" hidden>
+            <p>Ні. Ця практична є продовженням попередньої, тому використовується готовий HTML/CSS-сайт.</p>
+          </div>
+          <button class="accordion-button" type="button" aria-expanded="false">Де зберігається тема?</button>
+          <div class="accordion-panel" hidden>
+            <p>Обрана тема зберігається у localStorage браузера та відновлюється після перезавантаження.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Фільтр карток</h2>
+        <div class="filter-buttons" aria-label="Фільтр контенту">
+          <button type="button" data-filter="all">Усі</button>
+          <button type="button" data-filter="study">Навчання</button>
+          <button type="button" data-filter="projects">Проєкти</button>
+          <button type="button" data-filter="media">Медіа</button>
+        </div>
+        <div class="cards-grid filter-grid">
+          <article class="card service-card" data-category="study">
+            <h3>HTML/CSS</h3>
+            <p>Базова структура сторінок і оформлення сайту.</p>
+          </article>
+          <article class="card service-card" data-category="projects">
+            <h3>JavaScript</h3>
+            <p>Інтерактивність, події, DOM та localStorage.</p>
+          </article>
+          <article class="card service-card" data-category="media">
+            <h3>Медіа</h3>
+            <p>Відео, аудіо, зображення та модальні вікна.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container content-card">
+        <h2>Модальне вікно</h2>
+        <p>Натисніть кнопку, щоб відкрити модальне вікно з описом роботи.</p>
+        <button class="open-modal" type="button">Відкрити деталі</button>
+      </div>
+    </section>
+
+    <div class="modal" hidden>
+      <div class="modal-overlay" data-close-modal></div>
+      <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" data-close-modal aria-label="Закрити">×</button>
+        <h2 id="modal-title">Деталі практичної</h2>
+        <p>У цьому проєкті реалізовано мобільне меню, тему, кнопку вгору, акордеон, фільтр, модальне вікно та форму з перевіркою.</p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span class="current-year">2026</span> MySite. Практична робота з JavaScript.</p>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Повернутися вгору">↑</button>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про мене | Мій сайт</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">MySite</a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Перемкнути тему">🌙 Тема</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">☰ Меню</button>
+      </div>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list" id="site-menu">
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="about.html">Про мене</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-title">
+      <div class="container">
+        <p class="eyebrow">Сторінка про мене</p>
+        <h1>Про автора сайту</h1>
+        <p class="lead">Тут розміщено коротку інформацію, відео та аудіо у вигляді окремих медіакарток.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-column">
+        <article class="content-card">
+          <h2>Коротка інформація</h2>
+          <p>Мене звати Денис. Я навчаюся створювати вебсторінки, працювати з HTML і CSS, оформлювати елементи сайту та робити сторінки зручними для користувача.</p>
+          <p>У цій практичній роботі використано зовнішні таблиці стилів, класи, Flexbox, таблиці, медіаелементи, форму та адаптивність.</p>
+        </article>
+        <article class="card accent-card">
+          <h2>Навички</h2>
+          <ol class="styled-list">
+            <li>HTML-розмітка сторінок</li>
+            <li>Підключення CSS</li>
+            <li>Оформлення блоків</li>
+            <li>Адаптивна верстка</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container media-layout">
+        <article class="media-card">
+          <h2>Відео</h2>
+          <video controls poster="../assets/img/site-preview.svg">
+            <source src="../assets/media/sample-video.mp4" type="video/mp4">
+            Ваш браузер не підтримує відео.
+          </video>
+          <p class="caption">Приклад блоку з відео.</p>
+        </article>
+        <article class="media-card">
+          <h2>Аудіо</h2>
+          <audio controls>
+            <source src="../assets/media/sample-audio.mp3" type="audio/mpeg">
+            Ваш браузер не підтримує аудіо.
+          </audio>
+          <p class="caption">Приклад аудіоелемента, оформленого у спільному стилі сайту.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span class="current-year">2026</span> MySite. Практична робота з JavaScript.</p>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Повернутися вгору">↑</button>
+</body>
+</html>

@@ -1,0 +1,121 @@
+/* Responsive styles for tablets and mobile screens */
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 20px, 1100px);
+  }
+
+  .section {
+    padding: 32px 0;
+  }
+
+  .header-inner {
+    min-height: auto;
+    padding: 16px 0;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .nav-list a {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .two-column,
+  .media-layout {
+    flex-direction: column;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  .image-card,
+  .card,
+  .content-card,
+  .media-card,
+  .contact-form {
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  th,
+  td {
+    padding: 10px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .lead {
+    font-size: 16px;
+  }
+
+  .button,
+  button {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .main-nav {
+    width: 100%;
+  }
+
+  .nav-list {
+    display: none;
+  }
+
+  .nav-list.is-open {
+    display: flex;
+  }
+
+  .filter-buttons button,
+  .form-actions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .catalog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog-panel {
+    padding: 18px;
+  }
+
+  .catalog-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти | Мій сайт</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <link rel="stylesheet" href="../styles/responsive.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">MySite</a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Перемкнути тему">🌙 Тема</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">☰ Меню</button>
+      </div>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <ul class="nav-list" id="site-menu">
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="about.html">Про мене</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-title">
+      <div class="container">
+        <p class="eyebrow">Зворотний зв'язок</p>
+        <h1>Контактна форма</h1>
+        <p class="lead">Форма має стилізовані поля, підписи, select, textarea, fieldset, checkbox, radio та кнопку.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container form-container">
+        <form class="contact-form" id="contact-form" action="#" method="post" novalidate>
+          <h2>Напишіть повідомлення</h2>
+
+          <div class="form-group">
+            <label for="name">Ім'я</label>
+            <input type="text" id="name" name="name" placeholder="Введіть ім'я" required>
+            <small class="error-message" data-error-for="name"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+            <small class="error-message" data-error-for="email"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Тема</label>
+            <select id="topic" name="topic">
+              <option value="question">Питання</option>
+              <option value="feedback">Відгук</option>
+              <option value="other">Інше</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Спосіб відповіді</legend>
+            <label class="choice"><input type="radio" name="reply" value="email" checked> Email</label>
+            <label class="choice"><input type="radio" name="reply" value="phone"> Телефон</label>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="message">Повідомлення</label>
+            <textarea id="message" name="message" rows="5" maxlength="300" placeholder="Напишіть текст повідомлення" required></textarea>
+            <small class="char-counter">0 / 300 символів</small>
+            <small class="error-message" data-error-for="message"></small>
+          </div>
+
+          <label class="choice agreement">
+            <input type="checkbox" name="agree" required>
+            Я погоджуюся з обробкою даних
+          </label>
+          <small class="error-message" data-error-for="agree"></small>
+
+          <div class="form-actions">
+            <button type="submit">Надіслати</button>
+            <button class="clear-draft" type="button">Очистити чернетку</button>
+          </div>
+
+          <div class="form-result" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span class="current-year">2026</span> MySite. Практична робота з JavaScript.</p>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Повернутися вгору">↑</button>
+</body>
+</html>

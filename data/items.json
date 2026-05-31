@@ -1,0 +1,12 @@
+[
+  {"id": 1, "title": "HTML Starter", "category": "frontend", "description": "Базовий набір знань для створення структури сторінки.", "level": "Початковий", "rating": 4.6, "price": 1200, "featured": true},
+  {"id": 2, "title": "CSS Layout", "category": "frontend", "description": "Flexbox, Grid, адаптивність і сучасне оформлення інтерфейсу.", "level": "Середній", "rating": 4.8, "price": 1500, "featured": true},
+  {"id": 3, "title": "JavaScript DOM", "category": "frontend", "description": "Події, класи, атрибути, модальні вікна та робота з формами.", "level": "Середній", "rating": 4.9, "price": 1800, "featured": true},
+  {"id": 4, "title": "UI Design Basics", "category": "design", "description": "Кольори, типографіка, композиція та оформлення карток.", "level": "Початковий", "rating": 4.4, "price": 1100, "featured": false},
+  {"id": 5, "title": "Portfolio Website", "category": "projects", "description": "Практичний проєкт для створення власного сайту-портфоліо.", "level": "Середній", "rating": 4.7, "price": 2000, "featured": true},
+  {"id": 6, "title": "Fetch and JSON", "category": "courses", "description": "Асинхронне завантаження даних, стани loading, error та empty.", "level": "Середній", "rating": 4.9, "price": 1900, "featured": true},
+  {"id": 7, "title": "Responsive Practice", "category": "frontend", "description": "Практика адаптації сайту для desktop, tablet і mobile.", "level": "Початковий", "rating": 4.3, "price": 900, "featured": false},
+  {"id": 8, "title": "Form Validation", "category": "courses", "description": "Перевірка полів, повідомлення про помилки та localStorage.", "level": "Середній", "rating": 4.5, "price": 1300, "featured": false},
+  {"id": 9, "title": "Landing Page Design", "category": "design", "description": "Створення першого екрана, секцій, кнопок та візуальної ієрархії.", "level": "Початковий", "rating": 4.2, "price": 1000, "featured": false},
+  {"id": 10, "title": "Mini Shop Catalog", "category": "projects", "description": "Каталог з пошуком, фільтрацією, сортуванням і обраним.", "level": "Просунутий", "rating": 5.0, "price": 2500, "featured": true}
+]
